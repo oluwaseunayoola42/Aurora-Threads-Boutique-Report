@@ -1,6 +1,7 @@
 # 🧵 Aurora Threads Boutique Dashboard
 
 A Power BI dashboard providing a full sales performance overview for Aurora Threads Boutique across **3 stores**, tracking revenue, customers, products, and payment behaviour.
+---
 
 [Dashboard]
 <img width="892" height="501" alt="image" src="https://github.com/user-attachments/assets/7ed5f441-6291-47e6-adf8-56fc496abca6" />
